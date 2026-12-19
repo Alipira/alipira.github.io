@@ -1,9 +1,4 @@
-/* ============================================================
-   print.css — turns the hub page into a printable CV.
-   Browser → Print → Save as PDF gives a clean document: name,
-   contact line, profile, experience, credentials. Everything
-   else on the page is dropped.
-   ============================================================ */
+/* Print: turns the home page into a one-document CV. */
 @media print{
   :root{
     --bg:#fff; --surface:#fff; --ink:#000; --muted:#444;
@@ -14,8 +9,8 @@
   .wrap{max-width:none;padding:0}
 
   /* drop everything that isn't the CV */
-  .site-head, .site-foot, #library, #research, #contact,
-  .avatar, .stats, .fig, .cvtools, .skip, .verify{display:none !important}
+  .site-head, .site-foot, #library, #research, #projects, #contact,
+  .avatar, .stats, .fig, .cvtools, .skip, .hero-links .btn{display:none !important}
 
   .hero{padding:0 0 12pt}
   .hero-grid{display:block}
@@ -39,13 +34,12 @@
     grid-template-columns:150pt 1fr;gap:14pt;padding:10pt 0;
     break-inside:avoid;page-break-inside:avoid;
   }
-  .rail{padding-left:0}
-  .rail::before,.rail::after{display:none}
   .rail h3{font-size:11pt}
   .role-block{break-inside:avoid;page-break-inside:avoid}
   .role-block li{padding-bottom:4pt;max-width:none}
   .role-block li::before{background:#000}
-  .credentials{gap:14pt}
+  .credentials{gap:14pt;margin-top:14pt}
+  .cred li:first-child{border-top:0}
 
   a{text-decoration:none;color:#000}
   .reveal{opacity:1 !important;transform:none !important}
