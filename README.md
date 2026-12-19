@@ -12,6 +12,8 @@ library of free learning resources, and independent research write-ups.
 /assets/site.js               theme toggle, scroll reveal, footer year
 /research/
   non-technical-loss/         PI-STGAT detector test report
+/projects/
+  steel-sop/                  S&OP dashboard showcase (screenshots, link to the live demo)
 /.nojekyll                    serve files as-is, no Jekyll build
 ```
 
